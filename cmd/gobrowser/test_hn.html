@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hacker News</title>
+    <style>
+        body {
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 10pt;
+            color: #000000;
+            background-color: #f6f6ef;
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            background-color: #ff6600;
+            padding: 2px;
+        }
+        .header table {
+            width: 100%;
+        }
+        .header td {
+            padding: 0 4px;
+        }
+        .logo {
+            border: 1px solid white;
+            padding: 1px 4px;
+            color: white;
+            font-weight: bold;
+        }
+        .nav-links a {
+            color: #000000;
+            text-decoration: none;
+            margin-right: 10px;
+        }
+        .content {
+            padding: 8px;
+        }
+        .story {
+            margin-bottom: 8px;
+        }
+        .story-rank {
+            color: #828282;
+            display: inline-block;
+            width: 20px;
+            text-align: right;
+            margin-right: 4px;
+        }
+        .vote-arrow {
+            color: #828282;
+            margin-right: 4px;
+        }
+        .story-title {
+            color: #000000;
+            text-decoration: none;
+        }
+        .story-title:visited {
+            color: #828282;
+        }
+        .story-domain {
+            color: #828282;
+            font-size: 8pt;
+            margin-left: 4px;
+        }
+        .story-meta {
+            color: #828282;
+            font-size: 7pt;
+            margin-left: 28px;
+        }
+        .story-meta a {
+            color: #828282;
+            text-decoration: none;
+        }
+        .more-link {
+            margin-left: 28px;
+            margin-top: 16px;
+        }
+        .more-link a {
+            color: #000000;
+            text-decoration: none;
+        }
+        .footer {
+            border-top: 2px solid #ff6600;
+            margin-top: 16px;
+            padding: 16px;
+            text-align: center;
+        }
+        .footer a {
+            color: #000000;
+            text-decoration: none;
+            margin: 0 8px;
+        }
+        .search-box {
+            margin-top: 8px;
+            color: #828282;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <table>
+            <tr>
+                <td><span class="logo">Y</span></td>
+                <td><b>Hacker News</b></td>
+                <td class="nav-links">
+                    <a href="new">new</a> |
+                    <a href="front">past</a> |
+                    <a href="newcomments">comments</a> |
+                    <a href="ask">ask</a> |
+                    <a href="show">show</a> |
+                    <a href="jobs">jobs</a> |
+                    <a href="submit">submit</a>
+                </td>
+                <td style="text-align: right;"><a href="login">login</a></td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="content">
+        <div class="story">
+            <span class="story-rank">1.</span>
+            <span class="vote-arrow">▲</span>
+            <a href="#" class="story-title">Show HN: I built a browser from scratch in Go</a>
+            <span class="story-domain">(github.com)</span>
+            <div class="story-meta">
+                234 points by <a href="#">developer42</a> 3 hours ago | <a href="#">56 comments</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <span class="story-rank">2.</span>
+            <span class="vote-arrow">▲</span>
+            <a href="#" class="story-title">The State of WebAssembly 2024</a>
+            <span class="story-domain">(bytecodealliance.org)</span>
+            <div class="story-meta">
+                189 points by <a href="#">wasm_fan</a> 5 hours ago | <a href="#">42 comments</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <span class="story-rank">3.</span>
+            <span class="vote-arrow">▲</span>
+            <a href="#" class="story-title">Rust vs Go: A Comprehensive Comparison</a>
+            <span class="story-domain">(medium.com)</span>
+            <div class="story-meta">
+                156 points by <a href="#">rustacean</a> 7 hours ago | <a href="#">89 comments</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <span class="story-rank">4.</span>
+            <span class="vote-arrow">▲</span>
+            <a href="#" class="story-title">Understanding Linux Kernel Memory Management</a>
+            <span class="story-domain">(kernel.org)</span>
+            <div class="story-meta">
+                142 points by <a href="#">linux_dev</a> 4 hours ago | <a href="#">31 comments</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <span class="story-rank">5.</span>
+            <span class="vote-arrow">▲</span>
+            <a href="#" class="story-title">PostgreSQL 16: What's New</a>
+            <span class="story-domain">(postgresql.org)</span>
+            <div class="story-meta">
+                128 points by <a href="#">db_admin</a> 6 hours ago | <a href="#">27 comments</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <span class="story-rank">6.</span>
+            <span class="vote-arrow">▲</span>
+            <a href="#" class="story-title">The Rise of AI-Powered Development Tools</a>
+            <span class="story-domain">(openai.com)</span>
+            <div class="story-meta">
+                115 points by <a href="#">ai_researcher</a> 2 hours ago | <a href="#">73 comments</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <span class="story-rank">7.</span>
+            <span class="vote-arrow">▲</span>
+            <a href="#" class="story-title">Building Distributed Systems with Go</a>
+            <span class="story-domain">(golang.org)</span>
+            <div class="story-meta">
+                98 points by <a href="#">gopher</a> 8 hours ago | <a href="#">19 comments</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <span class="story-rank">8.</span>
+            <span class="vote-arrow">▲</span>
+            <a href="#" class="story-title">Machine Learning for Systems Engineers</a>
+            <span class="story-domain">(google.com)</span>
+            <div class="story-meta">
+                87 points by <a href="#">ml_engineer</a> 5 hours ago | <a href="#">15 comments</a>
+            </div>
+        </div>
+
+        <div class="more-link">
+            <a href="#">More</a>
+        </div>
+    </div>
+
+    <div class="footer">
+        <a href="#">Guidelines</a> |
+        <a href="#">FAQ</a> |
+        <a href="#">Lists</a> |
+        <a href="#">API</a> |
+        <a href="#">Security</a> |
+        <a href="#">Legal</a> |
+        <a href="#">Apply to YC</a> |
+        <a href="#">Contact</a>
+        <div class="search-box">
+            Search: <input type="text" size="20"/>
+        </div>
+    </div>
+</body>
+</html>
